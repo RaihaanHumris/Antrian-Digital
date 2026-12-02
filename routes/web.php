@@ -6,8 +6,8 @@ use App\Http\Controllers\KelolaAntrian;
 
 // 1. Rute Halaman Publik (Pengunjung & Layar TV Monitor)
 Route::get('/', [AntrianPublik::class, 'halamanUtama'])->name('publik.utama');
-Route::get('/api/data-antrian', [AntrianPublik::class, 'ambilDataRealtime'])->name('publik.data');
-Route::post('/api/ambil-antrian', [AntrianPublik::class, 'ambilNomorMandiri'])->name('publik.ambil');
+Route::get('/publik/data-antrian', [AntrianPublik::class, 'ambilDataRealtime'])->name('publik.data');
+Route::post('/publik/ambil-antrian', [AntrianPublik::class, 'ambilNomorMandiri'])->name('publik.ambil');
 
 // 2. Rute Gambar Aset Khusus (Background Login Grid)
 Route::get('/images/bg-login.png', function () {
